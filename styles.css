@@ -1,0 +1,30 @@
+body {
+    background-color: #f7ebfc;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #0292d4;
+}
+
+p {
+    color: #024e22;
+    font-size: 18px;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+
+a {
+    color: rgb(66, 66, 250);
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(195, 6, 252);
+    font-size: 18px;
+}
